@@ -1,0 +1,1 @@
+jacobi_parok.txt filter=lfs diff=lfs merge=lfs -text
